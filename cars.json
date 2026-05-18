@@ -1,0 +1,241 @@
+{
+  "C001": {
+    "owner_name": "Rahul Sharma",
+    "city": "Ahmedabad",
+    "car_brand": "Honda",
+    "car_model": "City",
+    "service_type": "Basic",
+    "kilometers_driven": 1200,
+    "service_charge": 3.5,
+    "total_cost": 4200,
+    "service_status": "Normal Service"
+  },
+
+  "C002": {
+    "owner_name": "Priya Patel",
+    "city": "Surat",
+    "car_brand": "Hyundai",
+    "car_model": "Creta",
+    "service_type": "Premium",
+    "kilometers_driven": 2500,
+    "service_charge": 4.5,
+    "total_cost": 11250,
+    "service_status": "Medium Service"
+  },
+
+  "C003": {
+    "owner_name": "Amit Verma",
+    "city": "Rajkot",
+    "car_brand": "Toyota",
+    "car_model": "Innova",
+    "service_type": "Full",
+    "kilometers_driven": 4000,
+    "service_charge": 5,
+    "total_cost": 20000,
+    "service_status": "Heavy Service"
+  },
+
+  "C004": {
+    "owner_name": "Neha Joshi",
+    "city": "Vadodara",
+    "car_brand": "Maruti",
+    "car_model": "Swift",
+    "service_type": "Basic",
+    "kilometers_driven": 1000,
+    "service_charge": 3,
+    "total_cost": 3000,
+    "service_status": "Normal Service"
+  },
+
+  "C005": {
+    "owner_name": "Karan Mehta",
+    "city": "Mumbai",
+    "car_brand": "Kia",
+    "car_model": "Seltos",
+    "service_type": "Premium",
+    "kilometers_driven": 3200,
+    "service_charge": 4,
+    "total_cost": 12800,
+    "service_status": "Medium Service"
+  },
+
+  "C006": {
+    "owner_name": "Sneha Kapoor",
+    "city": "Delhi",
+    "car_brand": "Tata",
+    "car_model": "Nexon",
+    "service_type": "Full",
+    "kilometers_driven": 5000,
+    "service_charge": 4,
+    "total_cost": 20000,
+    "service_status": "Heavy Service"
+  },
+
+  "C007": {
+    "owner_name": "Rohan Shah",
+    "city": "Pune",
+    "car_brand": "Mahindra",
+    "car_model": "XUV700",
+    "service_type": "Premium",
+    "kilometers_driven": 2700,
+    "service_charge": 4.2,
+    "total_cost": 11340,
+    "service_status": "Medium Service"
+  },
+
+  "C008": {
+    "owner_name": "Anjali Desai",
+    "city": "Ahmedabad",
+    "car_brand": "Renault",
+    "car_model": "Kiger",
+    "service_type": "Basic",
+    "kilometers_driven": 900,
+    "service_charge": 3,
+    "total_cost": 2700,
+    "service_status": "Normal Service"
+  },
+
+  "C009": {
+    "owner_name": "Vikas Yadav",
+    "city": "Jaipur",
+    "car_brand": "Ford",
+    "car_model": "EcoSport",
+    "service_type": "Full",
+    "kilometers_driven": 4200,
+    "service_charge": 4.5,
+    "total_cost": 18900,
+    "service_status": "Heavy Service"
+  },
+
+  "C010": {
+    "owner_name": "Meera Singh",
+    "city": "Lucknow",
+    "car_brand": "Skoda",
+    "car_model": "Slavia",
+    "service_type": "Premium",
+    "kilometers_driven": 2600,
+    "service_charge": 4.3,
+    "total_cost": 11180,
+    "service_status": "Medium Service"
+  },
+
+  "C011": {
+    "owner_name": "Arjun Nair",
+    "city": "Chennai",
+    "car_brand": "Volkswagen",
+    "car_model": "Virtus",
+    "service_type": "Basic",
+    "kilometers_driven": 1300,
+    "service_charge": 3.2,
+    "total_cost": 4160,
+    "service_status": "Normal Service"
+  },
+
+  "C012": {
+    "owner_name": "Pooja Agarwal",
+    "city": "Kolkata",
+    "car_brand": "Toyota",
+    "car_model": "Fortuner",
+    "service_type": "Full",
+    "kilometers_driven": 4500,
+    "service_charge": 5,
+    "total_cost": 22500,
+    "service_status": "Heavy Service"
+  },
+
+  "C013": {
+    "owner_name": "Yash Patel",
+    "city": "Surat",
+    "car_brand": "MG",
+    "car_model": "Hector",
+    "service_type": "Premium",
+    "kilometers_driven": 2800,
+    "service_charge": 4,
+    "total_cost": 11200,
+    "service_status": "Medium Service"
+  },
+
+  "C014": {
+    "owner_name": "Komal Trivedi",
+    "city": "Bhavnagar",
+    "car_brand": "Honda",
+    "car_model": "Amaze",
+    "service_type": "Basic",
+    "kilometers_driven": 1100,
+    "service_charge": 3.1,
+    "total_cost": 3410,
+    "service_status": "Normal Service"
+  },
+
+  "C015": {
+    "owner_name": "Harsh Pandya",
+    "city": "Rajkot",
+    "car_brand": "BMW",
+    "car_model": "X1",
+    "service_type": "Full",
+    "kilometers_driven": 5500,
+    "service_charge": 5,
+    "total_cost": 27500,
+    "service_status": "Heavy Service"
+  },
+
+  "C016": {
+    "owner_name": "Nidhi Shah",
+    "city": "Delhi",
+    "car_brand": "Audi",
+    "car_model": "A4",
+    "service_type": "Premium",
+    "kilometers_driven": 3000,
+    "service_charge": 4.5,
+    "total_cost": 13500,
+    "service_status": "Medium Service"
+  },
+
+  "C017": {
+    "owner_name": "Sanjay Kumar",
+    "city": "Patna",
+    "car_brand": "Tata",
+    "car_model": "Punch",
+    "service_type": "Basic",
+    "kilometers_driven": 1000,
+    "service_charge": 3.3,
+    "total_cost": 3300,
+    "service_status": "Normal Service"
+  },
+
+  "C018": {
+    "owner_name": "Isha Mehra",
+    "city": "Bhopal",
+    "car_brand": "Jeep",
+    "car_model": "Compass",
+    "service_type": "Full",
+    "kilometers_driven": 4800,
+    "service_charge": 4.8,
+    "total_cost": 23040,
+    "service_status": "Heavy Service"
+  },
+
+  "C019": {
+    "owner_name": "Devansh Modi",
+    "city": "Ahmedabad",
+    "car_brand": "Nissan",
+    "car_model": "Magnite",
+    "service_type": "Premium",
+    "kilometers_driven": 2400,
+    "service_charge": 4.2,
+    "total_cost": 10080,
+    "service_status": "Medium Service"
+  },
+
+  "C020": {
+    "owner_name": "Ritika Soni",
+    "city": "Indore",
+    "car_brand": "Maruti",
+    "car_model": "Baleno",
+    "service_type": "Basic",
+    "kilometers_driven": 800,
+    "service_charge": 3,
+    "total_cost": 2400,
+    "service_status": "Normal Service"
+  }
+}
